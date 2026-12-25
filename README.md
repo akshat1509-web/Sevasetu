@@ -266,6 +266,6 @@ The broader goal is to create a connected cleanliness ecosystem that makes waste
 
 ## License
 
-Copyright © 2026 Akshat Kumar Tank. All rights reserved.
+Copyright © 2026 Akshat Kumar Taank. All rights reserved.
 
 No permission is granted to copy, modify, redistribute, or commercially use this source code without prior written consent.
